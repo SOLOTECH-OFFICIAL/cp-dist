@@ -1,0 +1,5 @@
+a.json -text
+a.sig binary
+b.json -text
+b.sig binary
+l/* -text
