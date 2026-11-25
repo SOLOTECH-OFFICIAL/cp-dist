@@ -1,0 +1,17 @@
+{
+  "version": "0.3.0",
+  "published": "2026-11-25T16:39:32.7696704Z",
+  "asset": "r-1/r-1.bin",
+  "sha256": "a38581fc083d94910af0e55705bf12b300847ce273970914ddf14f964406aa21",
+  "requestForm": {
+    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tiDxwvzoLECZcvqJHLU5J49LJAX-8-BBlhLvJEgyjRdUMjJVVktIOEc0RUdTR002QUpJMlI3V0VNMC4u",
+    "fields": {
+      "account": "r625df76470d34826b7000e3110664d08",
+      "computer": "r8c64a73817ff4e05a69aecbec3a0e2e2",
+      "name": "r91c11bc2635840019c3a0e89715b8e33",
+      "requestCode": "r4fadb249631c4c1eba7eb9e2bf2231f6",
+      "user": "r70518f39ab4b448186bfd779bace150c",
+      "version": "r406fb70135334c288e55a8791d4f78f3"
+    }
+  }
+}
