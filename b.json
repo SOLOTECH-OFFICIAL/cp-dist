@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "published": "2026-11-25T16:39:32.7696704Z",
-  "asset": "r-1/r-1.bin",
-  "sha256": "a38581fc083d94910af0e55705bf12b300847ce273970914ddf14f964406aa21",
+  "version": "0.3.1",
+  "published": "2026-11-26T14:53:09.8867819Z",
+  "asset": "r-2/r-2.bin",
+  "sha256": "13633cd6df5fe6aa27200e8a0c02ba3107508af63248073680053e69c78ab7fd",
   "requestForm": {
     "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tiDxwvzoLECZcvqJHLU5J49LJAX-8-BBlhLvJEgyjRdUMjJVVktIOEc0RUdTR002QUpJMlI3V0VNMC4u",
     "fields": {
@@ -13,5 +13,12 @@
       "user": "r70518f39ab4b448186bfd779bace150c",
       "version": "r406fb70135334c288e55a8791d4f78f3"
     }
-  }
+  },
+  "releases": [
+    {
+      "version": "0.3.0",
+      "asset": "r-1/r-1.bin",
+      "sha256": "a38581fc083d94910af0e55705bf12b300847ce273970914ddf14f964406aa21"
+    }
+  ]
 }
