@@ -2,4 +2,6 @@ a.json -text
 a.sig binary
 b.json -text
 b.sig binary
+c.json -text
+c.sig binary
 l/* -text

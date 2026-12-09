@@ -1,7 +1,9 @@
 {
-  "seq": 7,
-  "published": "2026-12-01T15:16:39.7806354Z",
+  "seq": 8,
+  "published": "2026-12-09T11:38:42.1758281Z",
   "revoked": [],
   "provisionerRevoked": [],
-  "checkInBy": {}
+  "checkInBy": {},
+  "winprovRevoked": [],
+  "sticksRevoked": []
 }
