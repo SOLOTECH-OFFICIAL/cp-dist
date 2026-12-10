@@ -1,6 +1,11 @@
 {
-  "seq": 1,
-  "published": "2026-12-09T12:17:42Z",
+  "seq": 2,
+  "published": "2026-12-10T09:58:10Z",
+  "iot": {
+    "version": "VAa",
+    "asset": "r-5/r-5.bin",
+    "sha256": "55fda4da9672d24e329be961c592bbbbaa41155b4ed58cfd3686cbbbe63b69e0"
+  },
   "custom": {
     "version": "VAb",
     "asset": "r-4/r-4.bin",
