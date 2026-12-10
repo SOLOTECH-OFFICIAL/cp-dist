@@ -1,10 +1,10 @@
 {
-  "seq": 4,
-  "published": "2026-12-10T12:18:27Z",
+  "seq": 5,
+  "published": "2026-12-10T16:14:11Z",
   "iot": {
-    "version": "VAc",
-    "asset": "r-7/r-7.bin",
-    "sha256": "9596c296d0034d8196e64877cedb54387ca9f0f6531d25eeeccece7f831d61f2"
+    "version": "VAd",
+    "asset": "r-8/r-8.bin",
+    "sha256": "4e75c43771bae2527617b198837e461bbefeb064671ece9588962ec64219fb33"
   },
   "custom": {
     "version": "VAb",
