@@ -1,9 +1,14 @@
 {
-  "seq": 8,
-  "published": "2026-12-09T11:38:42.1758281Z",
+  "seq": 9,
+  "published": "2026-12-11T15:47:05.5075788Z",
   "revoked": [],
   "provisionerRevoked": [],
   "checkInBy": {},
   "winprovRevoked": [],
-  "sticksRevoked": []
+  "sticksRevoked": [
+    "9ade25419544126d756ed8b6bb6e1d3a049b0701d77831105289e005d7e983f6"
+  ],
+  "stickHigh": {
+    "7514a5506339d5722624d919ae2635e6f2cf137c60787fcb07521e37121c7de6": 2
+  }
 }
