@@ -1,6 +1,6 @@
 {
-  "seq": 5,
-  "published": "2026-12-10T16:14:11Z",
+  "seq": 6,
+  "published": "2026-12-11T11:38:24Z",
   "iot": {
     "version": "VAd",
     "asset": "r-8/r-8.bin",
@@ -10,5 +10,14 @@
     "version": "VAb",
     "asset": "r-4/r-4.bin",
     "sha256": "d9d84a05f586f7b7d39427713a6e4d89f95b1d57982dcc57fe238439c756d61e"
+  },
+  "runForm": {
+    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=tiDxwvzoLECZcvqJHLU5J49LJAX-8-BBlhLvJEgyjRdURFNQNDVZN1czWjlXSVNFUjVJSU9CRTcyTC4u",
+    "fields": {
+      "body": "re1b73634776c4e669bbbda8930cfb440",
+      "sig": "r3666aecbbd864f35a7ed5d5917029d67",
+      "stick": "r92b34b87414e4e9db70120e10d6ffa3a",
+      "type": "rcf8aed850b744b059494bd0ff5a99317"
+    }
   }
 }
