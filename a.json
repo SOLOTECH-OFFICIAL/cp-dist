@@ -1,6 +1,6 @@
 {
-  "seq": 9,
-  "published": "2026-12-11T15:47:05.5075788Z",
+  "seq": 10,
+  "published": "2026-12-17T15:41:45.8079567Z",
   "revoked": [],
   "provisionerRevoked": [],
   "checkInBy": {},
@@ -9,6 +9,6 @@
     "9ade25419544126d756ed8b6bb6e1d3a049b0701d77831105289e005d7e983f6"
   ],
   "stickHigh": {
-    "7514a5506339d5722624d919ae2635e6f2cf137c60787fcb07521e37121c7de6": 2
+    "7514a5506339d5722624d919ae2635e6f2cf137c60787fcb07521e37121c7de6": 3
   }
 }
